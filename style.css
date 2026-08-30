@@ -1,0 +1,281 @@
+/* Modern Reset */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+/* --- 1. MAIN BODY (White Background) --- */
+body {
+    background-color: #c3e0ec; /* Solid White */
+    color: #333333;            /* Dark Grey Text */
+    
+    /* Layout Centering */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+/* --- 2. NAVIGATION BAR (Green) --- */
+nav { 
+    width: 100%; 
+    background-color: #28a745; /* Green Color */
+    padding: 15px 50px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    color: white; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: bold; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px;
+    color: white; /* Ensure Logo text is white */
+}
+.logo img { height: 40px; }
+
+.nav-links a { 
+    color: white; /* Ensure Links are white */
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-weight: 500; 
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8; /* Slight fade when hovering */
+}
+
+/* --- 3. CARDS & CONTAINERS --- */
+.container { 
+    padding: 40px; 
+    width: 100%; 
+    max-width: 1000px; 
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
+    flex-wrap: wrap; 
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    /* Added a border because the background is now white too */
+    border: 1px solid #e0e0e0; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h2 { color: #333; margin-bottom: 10px; }
+.card p { color: #666; margin-bottom: 20px; font-size: 0.9rem; }
+
+/* --- 4. FORMS --- */
+.form-group { margin-bottom: 15px; text-align: left; }
+.form-group label { display: block; margin-bottom: 5px; color: #444; font-weight: 600; }
+.form-control { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; }
+
+/* --- 5. BUTTONS --- */
+.btn, .btn-primary, .btn-success, .btn-danger {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+
+    /* --- COLOR CHANGES --- */
+    background-color: #28a745 !important; /* FORCES ALL BUTTONS TO BE GREEN */
+    color: white !important;              /* KEEPS TEXT WHITE (Not Green) */
+    
+    transition: 0.3s;
+}
+
+/* Hover Effect (Darker Green) */
+.btn:hover, .btn-primary:hover, .btn-success:hover, .btn-danger:hover {
+    background-color: #218838 !important; /* Darker green when mouse is over it */
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   UPDATED MOBILE RESPONSIVENESS (FINAL FIX)
+   (This section fixes the messy Navbar)
+   ========================================= */
+
+/* 1. Make all images fit the screen automatically */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 2. Fix the Navigation Bar (Stack items cleanly) */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column; /* Stack Logo on top, Links below */
+        align-items: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    nav .logo {
+        margin-bottom: 15px; /* Add space below the logo */
+        font-size: 24px;
+    }
+
+    /* Target the container of the links */
+    .nav-links {
+        display: flex;
+        flex-direction: column; /* Force links to stack vertically */
+        width: 100%;
+        text-align: center;
+        gap: 10px; /* Space between each link */
+    }
+
+    /* Style the actual links */
+    .nav-links a {
+        display: block;       /* Make them fill the width */
+        padding: 10px;        /* Make them easy to tap */
+        background: rgba(255, 255, 255, 0.1); /* Slight background to see them better */
+        border-radius: 5px;
+        margin: 0;
+        font-size: 16px;
+    }
+    
+    /* 3. Keep the Mobile Card Width Fix */
+    .container, .card, .form-container, .wrapper {
+        width: 95% !important;
+        max-width: 100% !important;
+        margin: 10px auto;
+    }
+    
+    /* 4. Fix Text Sizes */
+    h1 { font-size: 24px; }
+    p { font-size: 14px; }
+}
+
+/* 5. Fix Tables (Crucial for Dashboards) */
+table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.dashboard-hero {
+    /* Blends the bus image strictly with Green Shuttle brand colors */
+    background: linear-gradient(rgba(40, 167, 69, 0.85), rgba(33, 136, 56, 0.95)), url('bus-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 1000px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border: 2px solid #28a745;
+}
+
+/* =========================================
+   MASTER DARK GLASSMORPHISM THEME
+   (Applies to all pages)
+   ========================================= */
+
+/* 1. Global Dark Background Image */
+body {
+    background: linear-gradient(rgba(15, 20, 25, 0.50), rgba(15, 20, 25, 0.60)), url('bus-bg.jpg') no-repeat center center fixed !important;
+    background-size: cover !important;
+    font-family: 'Poppins', 'Segoe UI', sans-serif !important;
+    color: #f8f9fa !important;
+    animation: fadeInPage 0.8s ease-out forwards;
+}
+
+/* 2. Glass Effect for ALL Cards Across All Pages */
+/* Targets .card (history), .event-card (events), .bus-item (bus list), and banners */
+.card, .action-cube, .bus-result-card, .event-card, .bus-item, .welcome-banner {
+    background: rgba(255, 255, 255, 0.08) !important; 
+    backdrop-filter: blur(15px) !important; 
+    -webkit-backdrop-filter: blur(15px) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.15) !important; 
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25) !important; 
+    border-left: 1px solid rgba(255, 255, 255, 0.3) !important; /* Replaces old solid colors with a glass edge */
+    color: #ffffff !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Card Hover Effect */
+.card:hover, .action-cube:hover, .bus-result-card:hover, .event-card:hover, .bus-item:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    transform: translateY(-3px) !important;
+}
+
+/* 3. Override Inline Dark Text in PHP Files */
+/* Forces all headings to be bright white */
+h1, h2, h3, h4, .card h3, .bus-item h3, .event-card h2, .welcome-banner h1 {
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5) !important;
+}
+
+/* Forces standard text to be a bright silver for readability */
+p, .card p, .bus-item div, .event-card p, .welcome-banner p, .bus-info {
+    color: #e2e8f0 !important;
+}
+
+/* Keep specific highlight colors (like green status or yellow badges) */
+.event-badge {
+    background: rgba(255, 193, 7, 0.9) !important;
+    color: #000 !important;
+    border: none !important;
+}
+strong { color: #ffffff !important; }
+
+/* 4. Glass Navbar for All Pages */
+nav {
+    background: rgba(40, 167, 69, 0.85) !important; 
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+/* 5. Clean Modal Design (For Rating Driver Page) */
+.modal-content {
+    background: rgba(30, 35, 40, 0.95) !important;
+    backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255,255,255,0.2) !important;
+    color: white !important;
+}
+
+/* --- PREMIUM TOAST NOTIFICATION --- */
+.toast-notification {
+    position: fixed;
+    top: 20px;
+    right: -350px; /* Hidden off-screen initially */
+    background: rgba(30, 35, 40, 0.95) !important;
+    backdrop-filter: blur(15px);
+    border-left: 5px solid #28a745;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    font-weight: 500;
+    z-index: 9999;
+    transition: right 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.toast-notification.show {
+    right: 20px; /* Slides in */
+}
+
+
