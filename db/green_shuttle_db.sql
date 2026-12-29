@@ -175,11 +175,7 @@ CREATE TABLE `drivers` (
 --
 
 INSERT INTO `drivers` (`id`, `name`, `bus_number`, `password`, `email`, `mobile_number`, `route_from`, `route_to`, `departure_time`, `total_seats`, `ticket_price`, `nic_number`, `whatsapp_number`, `emergency_name`, `emergency_phone`, `alt_driver_details`, `current_child_count`, `route_cities`, `availability_time`, `status`, `stop_1`, `price_1`, `stop_2`, `price_2`, `stop_3`, `price_3`, `stop_4`, `price_4`, `stop_5`, `price_5`, `driver_role`, `licence_photo`, `driver_photo`, `time_morning_start`, `time_morning_arrival`, `time_afternoon_start`, `time_afternoon_arrival`) VALUES
-(1, 'Saman Perera', 'NB-1234', '1234', 'driver@test.com', '0771234567', 'Kandy', 'Main Gate', '07:30:00', 40, 150.00, NULL, NULL, NULL, NULL, NULL, 0, NULL, NULL, 'active', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'driver', NULL, NULL, NULL, NULL, NULL, NULL),
-(2, 'dineth', 'nd - 1111', '1212', 'dnethmika9@gmail.com', '0712345678', 'Mathugama', 'Main Gate', '20:56:00', 40, 180.00, NULL, NULL, NULL, NULL, NULL, 0, NULL, NULL, 'active', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'driver', NULL, NULL, NULL, NULL, NULL, NULL),
-(9, 'nilaksha chathuranga ', 'NB-7777', 'qwer1234', 'qwer1@gmail.com', '1234566787', 'Kadawatha', 'Main Gate', '00:00:00', 40, 400.00, '200331813664', '1111111111', 'dineth nethmika', '12345678', 'bfcgfc - 46447', 20, 'matugama , sfgnvjvnb , gfgfcb', NULL, '0', 'chfchg', 345.00, 'ytfhc', 543.00, '', 0.00, '', 0.00, '', 0.00, 'driver', 'uploads/1769264912_licence.png', 'uploads/1769264912_photo.png', '19:57:00', '20:57:00', '07:57:00', '08:57:00'),
-(13, 'Amal Perera', 'NB-1234', '123123', 'nethmikadineth6@gmail.com', '0735683348', 'Mathugama', 'Main Gate', '00:00:00', 40, 500.00, '200987262525', '1111111111', 'dineth nethmika', '1234567898', 'vrthfbfgn', 20, 'matugama - dodangoda - makubura - nsbm', NULL, 'active', '', 0.00, '', 0.00, '', 0.00, '', 0.00, '', 0.00, 'driver', 'uploads/1788016092_licence.jpg', 'uploads/1788016092_photo.jpg', '08:33:00', '09:33:00', '18:33:00', '19:33:00'),
-(14, 'Piyal Perera', 'NB-1234', '098890', 'pkdnethmika@gmail.com', '0735683348', 'Mathugama', 'Main Gate', '00:00:00', 40, 500.00, '200987262525', '0714455646', 'dineth nethmika', '12345678', '', 20, 'matugama - dodangoda - makubura - nsbm', NULL, 'active', '', 0.00, '', 0.00, '', 0.00, '', 0.00, '', 0.00, 'driver', 'uploads/1788026071_licence.jpg', 'uploads/1788026071_photo.jpg', '11:23:00', '00:24:00', '23:24:00', '12:24:00');
+(1, 'Saman Perera', 'NB-1234', '1234', 'driver@test.com', '0771234567', 'Kandy', 'Main Gate', '07:30:00', 40, 150.00, NULL, NULL, NULL, NULL, NULL, 0, NULL, NULL, 'active', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'driver', NULL, NULL, NULL, NULL, NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -207,9 +203,9 @@ CREATE TABLE `event_buses` (
 --
 
 INSERT INTO `event_buses` (`id`, `bus_number`, `route`, `driver_name`, `driver_phone`, `bus_stand`, `event_date`, `departure_time`, `contact_email`, `ticket_price`, `total_seats`, `destination`) VALUES
-(2, 'dn - 1234', 'ambare', 'dineth', '123456789', 'main gate', '2026-01-21', '22:00:00', 'dnethmika9@gmail.com', 500.00, 45, 'Main Campus'),
+(2, 'dn - 1234', 'ambare', 'dineth', '123456789', 'main gate', '2026-01-21', '22:00:00', 'events-2@example.invalid', 500.00, 45, 'Main Campus'),
 (3, 'dn - 1234', 'ambare', 'yohani', '12345667', 'main gate', '2026-01-22', '22:02:00', 'yohaniranawaka63@gmail.com', 500.00, 45, 'Main Campus'),
-(6, 'NB-1234', 'Green Fiesta', 'Amal', '07876764534', 'Main Gate ', '2026-08-31', '23:11:00', 'pkdnethmika@gmail.com', 500.00, 45, 'Matugama');
+(6, 'NB-1234', 'Green Fiesta', 'Amal', '07876764534', 'Main Gate ', '2026-08-31', '23:11:00', 'events-6@example.invalid', 500.00, 45, 'Matugama');
 
 -- --------------------------------------------------------
 
@@ -280,10 +276,7 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `name`, `student_id`, `email`, `password`, `mobile_number`, `faculty`, `batch`) VALUES
-(1, 'John Doe', 'S001', 'student@test.com', '1234', '0712345678', 'Computing', '22.1'),
-(2, 'nethmika', '36704', 'pkdnethmika@students.nsbm.ac.lk', '1313', '0719878324', 'Computing', '25.1'),
-(3, 'Dineth', '34567', 'asdf@gmail.com', '4321', '0712345678', 'Computing', '25.1'),
-(5, 'Nethmika', '111111', 'dnethmika9@gmail.com', '121212', '12354567', 'Computing', '25.1');
+(1, 'John Doe', 'S001', 'student@test.com', '1234', '0712345678', 'Computing', '22.1');
 
 --
 -- Indexes for dumped tables
